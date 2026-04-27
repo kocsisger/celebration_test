@@ -42,6 +42,7 @@ public class DownloadAsyncTask extends AsyncTask<Void, Integer, String> {
     protected void onProgressUpdate(Integer... values) {
         super.onProgressUpdate(values);
         weakProgressBar.get().setProgress(values[0]);
+        weakTextView.get().setText(String.valueOf(values[0]+1)+"%");
     }
 
     @Override
